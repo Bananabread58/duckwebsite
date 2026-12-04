@@ -23,10 +23,30 @@ document.querySelector("h1").textContent = "Whats up?";
 const heroTitle = document.querySelector("h1");
 heroTitle.textContent = ` Hi welcome to this page`
 
+let clickCount = 0;
+
 function showMessage() {
     const showNewMessage = document.querySelector("#hero-message");
     showNewMessage.textContent = `Sup brochachino, welcome to ${siteName} my dude`;
+
+    clickCount = clickCount + 1;
+
+    function showMessage() {
+    console.log("show message ran");
+}
+console.log("page loaded");
+   function visitCount() {
+    console.log("The vist counts")
+   }
+console.log(clickCount);
 }
 
+function resetCount() {
+    clickCount = 0;
+    console.log(clickCount)
+}
+   const resetButton = document.querySelector("#reset-button");
+   resetButton.addEventListener("click", resetCount)
+console.log("page loaded");
 const heroMessage = document.querySelector("#hero-button");
 heroMessage.addEventListener("click", showMessage)

@@ -40,6 +40,7 @@ button {
 #hero-button {
     cursor: pointer;
     background-color: blanchedalmond;
+    transition: 0.2s;
 }
 #hero-button:hover {
     background-color: darkslateblue;
@@ -48,4 +49,7 @@ button {
 
 #hero-button:active {
     background-color: darkslategrey;
+}
+#main-nav.open {
+    display: none;
 }

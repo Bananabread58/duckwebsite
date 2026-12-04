@@ -56,3 +56,36 @@ Event: When something happens
 Event listener: It waits for the event to happen and calls a function over when it does
 add EventListener: Adds a event listner to an element 
 
+# Week 4 Monday HTML
+Button work today
+
+
+# Week 4 Tuesday CSS
+Transition: Makes a transition instead of instant
+duration: How long something lasts for.
+
+# Week 4 Wednesday  Javascript 
+console: hidden panel that shows messages for the builder
+console.log: writes a message in the consoles
+
+# Week 5 MONDAY HTML
+
+A toggle: Controls between 2 states
+Hamburger: 3 lines which represents the menu option
+
+
+
+
+#Week 5 Tuesday CSS
+
+Display: decides on how the element is shown, none can hide it 
+Combinded Selector: An ID and class put together with no space
+
+
+#week 5 wedenesday js
+Classlist: Lit os classes for an element that javascript can change
+classlist.add: Puts class on an element
+
+
+#week 5 thursday js
+Classtoggle: Toggles a class if its missing
