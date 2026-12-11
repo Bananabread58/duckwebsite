@@ -50,6 +50,16 @@ button {
 #hero-button:active {
     background-color: darkslategrey;
 }
-#main-nav.open {
+
+#main-nav {
     display: none;
 }
+
+#main-nav.open {
+    display: block;
+    
+}
+
+
+
+

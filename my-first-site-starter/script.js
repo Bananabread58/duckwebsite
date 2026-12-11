@@ -31,7 +31,11 @@ function showMessage() {
     const showNewMessage = document.querySelector("#hero-message");
     showNewMessage.textContent = `You clicked ${clickCount} this amount of times `;
     console.log("show message ran");
-
+function toggleMenu() {
+    const herotitle = document.querySelector("main-nav");
+    openMenu.classList.toggle("open")
+    menuButton.addEventListener("run", openMenu)
+}
     
  
     
@@ -50,3 +54,6 @@ function resetCount() {
 console.log("page loaded");
 const heroMessage = document.querySelector("#hero-button");
 heroMessage.addEventListener("click", showMessage)
+menuButton.addEventListener("run", openMenu)
+
+const menuButton = document.querySelector("#menu-button");

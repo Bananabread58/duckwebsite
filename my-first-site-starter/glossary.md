@@ -68,6 +68,10 @@ duration: How long something lasts for.
 console: hidden panel that shows messages for the builder
 console.log: writes a message in the consoles
 
+# Week 4 Thursday JS
+Counter: A variable that goes up by one each time somethihng happens
+
+
 # Week 5 MONDAY HTML
 
 A toggle: Controls between 2 states
