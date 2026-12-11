@@ -26,23 +26,23 @@ heroTitle.textContent = ` Hi welcome to this page`
 let clickCount = 0;
 
 function showMessage() {
-    const showNewMessage = document.querySelector("#hero-message");
-    showNewMessage.textContent = `Sup brochachino, welcome to ${siteName} my dude`;
-
-    clickCount = clickCount + 1;
-
-    function showMessage() {
     console.log("show message ran");
-}
-console.log("page loaded");
-   function visitCount() {
-    console.log("The vist counts")
-   }
+    clickCount = clickCount + 1;
+    const showNewMessage = document.querySelector("#hero-message");
+    showNewMessage.textContent = `You clicked ${clickCount} this amount of times `;
+    console.log("show message ran");
+
+    
+ 
+    
+
 console.log(clickCount);
 }
 
 function resetCount() {
     clickCount = 0;
+    const resetMessage = document.querySelector ("#hero-message");
+    resetMessage.textContent = "Count reset";
     console.log(clickCount)
 }
    const resetButton = document.querySelector("#reset-button");
